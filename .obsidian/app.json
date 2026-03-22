@@ -1,0 +1,10 @@
+{
+  "vimMode": false,
+  "defaultViewMode": "preview",
+  "showLineNumber": true,
+  "newFileLocation": "current",
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "attachmentFolderPath": "assets",
+  "promptDelete": false
+}

@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "14287326d0c75075",
+    "type": "split",
+    "children": [
+      {
+        "id": "f558a066dad6a29f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3fa00e0ca83f2444",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/MinnieSweets.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MinnieSweets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "af8901197b413596",
+    "type": "split",
+    "children": [
+      {
+        "id": "aff818a746a43308",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e4b76f82bc6058d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "46e69646e815e88f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "715fc6a4a1c3e6d8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7f2ecfef3835aefc",
+    "type": "split",
+    "children": [
+      {
+        "id": "d90fec46d2c999cc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2135785bbdd486a0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "54e4691384d148db",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "9d31df0c5bfd6b3f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "da77c834dc81c9ad",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ef81b960aa2fb3c1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "3fa00e0ca83f2444",
+  "lastOpenFiles": [
+    "projects/PixelDrop.md",
+    "projects/n8n.md",
+    "projects/Zig.md",
+    "projects/SurplusMap.md",
+    "projects/SupabaseDeepDive.md",
+    "projects/ResourceFlowSimulator.md",
+    "projects/OpenClawSkills.md",
+    "projects/OllamaLocalAI.md",
+    "projects/MutualAidDispatch.md",
+    "projects/LocalFoodHub.md",
+    "projects/LibraryOfThings.md",
+    "projects/CityOfTheFuture.md",
+    "projects/CampaignSiteGenerator.md",
+    "projects/Bun.md",
+    "projects/Biome.md",
+    "projects/Astro.md",
+    "projects/FifTeen.md",
+    "projects/GetKith.md",
+    "projects/Cort4Congress.md",
+    "projects/CodeGlass Site.md",
+    "projects/Code Guide.md",
+    "projects/ChoreGate.md",
+    "Home.md",
+    "projects/SwarmCast.md",
+    "projects/Toolchain Test.md",
+    "projects/NonSense Apps.md",
+    "instructions",
+    "walkthroughs/examples",
+    "README.md.tmp.13244.1774126681818",
+    "README.md.tmp.13244.1774126678703",
+    "README.md.tmp.13244.1774126674182",
+    "README.md.tmp.13244.1774126673170",
+    "README.md.tmp.13244.1774126665241",
+    "CLAUDE.md.tmp.13244.1774126374688",
+    "walkthroughs/Triangulate",
+    "walkthroughs/SwarmCast"
+  ]
+}
